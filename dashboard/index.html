@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Incident Management Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Incident Management System</h1>
+        <p>Monitor and manage system incidents</p>
+    </header>
+
+    <main>
+
+        <section class="dashboard-cards">
+
+            <div class="card">
+                <h3>Total Incidents</h3>
+                <p id="total-incidents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Open Incidents</h3>
+                <p id="open-incidents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Critical Incidents</h3>
+                <p id="critical-incidents">0</p>
+            </div>
+
+        </section>
+
+       <section class="incident-section">
+
+    <h2>All Incidents</h2>
+    <p id="message"></p>
+
+    <div class="filter-container">
+
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search by ID, name or assignee..."
+        >
+
+        <select id="severity-filter">
+
+            <option value="">All Severities</option>
+            <option value="CRITICAL">Critical</option>
+            <option value="HIGH">High</option>
+            <option value="WARNING">Warning</option>
+            <option value="INFO">Info</option>
+
+        </select>
+
+        <select id="status-filter">
+
+            <option value="">All Statuses</option>
+            <option value="OPEN">Open</option>
+            <option value="IN_PROGRESS">In Progress</option>
+            <option value="RESOLVED">Resolved</option>
+            <option value="CLOSED">Closed</option>
+
+        </select>
+
+    </div>
+
+    <table>
+
+    <thead>
+        <tr>
+            <th>Incident ID</th>
+            <th>Rule Name</th>
+            <th>Severity</th>
+            <th>Status</th>
+            <th>Update Status</th>
+            <th>Assigned To</th>
+            <th>Assign</th>
+            </tr>
+    </thead>
+        <tbody id="incident-table-body">
+        </tbody>
+
+    </table>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

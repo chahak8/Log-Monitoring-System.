@@ -1,0 +1,14 @@
+[
+    {
+        "incident_id": "INC-001",
+        "severity": "CRITICAL",
+        "status": "IN_PROGRESS",
+        "assigned_to": "Rahul"
+    },
+    {
+        "incident_id": "INC-002",
+        "severity": "HIGH",
+        "status": "OPEN",
+        "assigned_to": null
+    }
+]
