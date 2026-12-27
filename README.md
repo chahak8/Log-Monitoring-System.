@@ -190,7 +190,7 @@ Follow these steps to set up the project locally.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/chahak8/Log-Monitoring-System..git
 ```
 
 Navigate into the project directory:
