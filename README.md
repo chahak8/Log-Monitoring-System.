@@ -70,15 +70,12 @@ The main objectives of this project are:
 
 The application follows a modular architecture in which different components perform specific responsibilities.
 
-## Dashboard Preview
+### Dashboard Preview
 
-The web dashboard provides a centralised interface for monitoring incidents, viewing their severity and status, and managing incident assignments.
 The dashboard provides an overview of system incidents,
 including severity, status, assignment and incident statistics.
 
-<a href="docs/screenshots/dashboard.png">
-  <img src="docs/screenshots/dashboard.png" alt="Dashboard Overview" width="800">
-</a>
+![Dashboard Overview](docs/screenshots/dashboard.png)
 
 ### API Documentation
 
@@ -86,9 +83,7 @@ The backend API documentation is generated using FastAPI
 and Swagger UI. It allows developers to explore and test
 available API endpoints.
 
-<a href="docs/screenshots/api-documentation.png">
-  <img src="docs/screenshots/api-documentation.png" alt="API Documentation" width="800">
-</a>
+![API Documentation](docs/screenshots/api-documentation.png)
 
 ### System Workflow
 
