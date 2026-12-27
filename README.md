@@ -8,6 +8,12 @@ The system collects log data, parses and analyzes log entries, identifies potent
 
 It provides a FastAPI backend and a web-based dashboard to view, filter, assign, and manage incidents.
 
+## Project Status
+
+The project has completed its core development, including log processing, rule-based detection, incident management, REST API development, and dashboard integration.
+
+Testing, documentation, and deployment preparation are part of the finalisation phase.
+
 ## 2. Problem Statement
 
 Application logs contain important information about the health and performance of software systems. However, manually monitoring large volumes of log data can be time-consuming and makes it difficult to identify errors, unusual activities, and recurring issues.
@@ -64,6 +70,26 @@ The main objectives of this project are:
 
 The application follows a modular architecture in which different components perform specific responsibilities.
 
+## Dashboard Preview
+
+The web dashboard provides a centralised interface for monitoring incidents, viewing their severity and status, and managing incident assignments.
+The dashboard provides an overview of system incidents,
+including severity, status, assignment and incident statistics.
+
+<a href="docs/screenshots/dashboard.png">
+  <img src="docs/screenshots/dashboard.png" alt="Dashboard Overview" width="800">
+</a>
+
+### API Documentation
+
+The backend API documentation is generated using FastAPI
+and Swagger UI. It allows developers to explore and test
+available API endpoints.
+
+<a href="docs/screenshots/api-documentation.png">
+  <img src="docs/screenshots/api-documentation.png" alt="API Documentation" width="800">
+</a>
+
 ### System Workflow
 
 ```text
@@ -104,6 +130,8 @@ Application Logs
 - **FastAPI Backend:** Provides REST API endpoints.
 - **Frontend Dashboard:** Displays incident information and provides management functionality.
 - **JSON Storage:** Maintains incident information persistently.
+
+
 
 ## 7. Project Folder Structure
 
@@ -256,6 +284,16 @@ PYTHONPATH=src pytest tests/ -v
 ```
 
 The `-v` option displays detailed test results.
+
+### Test Results
+
+The project currently includes 13 automated tests covering:
+
+- API functionality
+- Incident management operations
+- Log parsing and validation
+
+All 13 automated tests passed during the latest test run.
 
 ## 12. Data Storage
 

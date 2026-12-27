@@ -1,3 +1,4 @@
+import os
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -7,10 +8,15 @@ from logger_config import logger
 
 from incident_manager import load_incidents, save_incidents, update_incident_status, create_single_incident, assign_incident
 
+APP_ENV = os.getenv("APP_ENV", "development")
+
+DEBUG = APP_ENV == "development"
+
 app = FastAPI(
     title="Log Monitoring and Incident Management System",
     description="API for managing and monitoring system incidents",
     version="1.0.0", 
+    debug=DEBUG
 )
 
 app.add_middleware(
